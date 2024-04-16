@@ -2,6 +2,24 @@
 
 List of options available for this theme
 
+## For now, others
+
+#### Fix windows controls for Linux
+
+<!-- TODO -->
+> Description here
+
+`arcticfox.linux-windows-controls`
+
+<details>
+	<summary>Comparison</summary>
+
+| Off  | On   |
+| ---- | ---- |
+| TODO | TODO |
+
+</details>
+
 ## Icons
 
 #### Icons in the context menu
@@ -58,5 +76,6 @@ List of options available for this theme
 | Off  | On   |
 | ---- | ---- |
 | TODO | TODO |
+<!-- TODO -->
 
 </details>
