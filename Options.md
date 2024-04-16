@@ -19,6 +19,7 @@ List of options available for this theme
 
 > Some icons are objects of change, and are as placeholder. <br>
 > If you created/found icon, that can be used, create a [issue](https://github.com/Kaedriz/ArcticFox/issues/new/choose) for it. <br>
+
 <!-- TODO: Link to be added that points to icons guideline -->
 
 </details>
@@ -40,5 +41,22 @@ List of options available for this theme
 > If you created/found icon, that can be used, create a [issue](https://github.com/Kaedriz/ArcticFox/issues/new/choose) for it. <br>
 
 <!-- TODO: Link to be added that points to icons guideline -->
+
+</details>
+
+## Optional sites styling
+
+> Optional styling for sites below to loosely match color themes
+
+#### Youtube
+
+`arcticfox.sites.youtube`
+
+<details>
+	<summary>Comparison</summary>
+
+| Off  | On   |
+| ---- | ---- |
+| TODO | TODO |
 
 </details>
