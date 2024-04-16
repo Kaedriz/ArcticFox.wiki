@@ -15,7 +15,7 @@ List of options available for this theme
 
 | Off                                     | On                                     |
 | --------------------------------------- | -------------------------------------- |
-| ![](./media/context-menu_icons_off.webp) | ![](./media/context-menu_icons_on.webp) |
+| ![](images/context-menu_icons_off.webp) | ![](images/context-menu_icons_on.webp) |
 
 > Some icons are objects of change, and are as placeholder. <br>
 > If you created/found icon, that can be used, create a [issue](https://github.com/Kaedriz/ArcticFox/issues/new/choose) for it. <br>
@@ -34,7 +34,7 @@ List of options available for this theme
 
 | Off                                 | On                                 |
 | ----------------------------------- | ---------------------------------- |
-| ![](./media/app-menu_icons_off.webp) | ![](./media/app-menu_icons_on.webp) |
+| ![](images/app-menu_icons_off.webp) | ![](images/app-menu_icons_on.webp) |
 
 > Some icons are objects of change, and are as placeholder. <br>
 > If you created/found icon, that can be used, create a [issue](https://github.com/Kaedriz/ArcticFox/issues/new/choose) for it. <br>
