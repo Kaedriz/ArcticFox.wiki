@@ -6,7 +6,7 @@ List of options available for this theme
 
 #### Icons in the context menu
 
-###### Menu when you click right click
+> Menu when you click right click
 
 `arcticfox.context-menu.icons`
 
@@ -25,7 +25,7 @@ List of options available for this theme
 
 #### Icons in the app menu
 
-###### Menu when you click >> button at the top right
+> Menu when you click >> button at the top right
 
 `arcticfox.app-menu.icons`
 
