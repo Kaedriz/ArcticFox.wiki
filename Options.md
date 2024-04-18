@@ -4,10 +4,21 @@ List of options available for this theme
 
 ## For now, others
 
+#### Undocumented yet
+
+`arcticfox.audio-indicator`
+`arcticfox.container-indicator`
+`arcticfox.container-indicator.style-1`
+`arcticfox.container-indicator.style-2`
+`arcticfox.container-indicator.style-3`
+`arcticfox.extensions-menu`
+`arcticfox.extensions-badge`
+`arcticfox.extensions-icons`
+
 #### Fix windows controls for Linux
 
-<!-- TODO -->
-> Description here
+> Provide window control icons similar to KDE Breeze when using themes
+<!-- TODO: Mention about possibility of replacing them with custom ones -->
 
 `arcticfox.linux-windows-controls`
 
