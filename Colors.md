@@ -107,7 +107,7 @@
 `--lwt-toolbar-field-highlight`
 
 #### Toolbar Field Separator
-`?????`
+`--toolbarseparator-color`
 
 #### Toolbar Field Text Focus
 `--toolbar-field-focus-color`
