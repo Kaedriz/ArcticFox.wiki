@@ -11,6 +11,7 @@ List of options available for this theme
 `arcticfox.container-indicator.style-1`
 `arcticfox.container-indicator.style-2`
 `arcticfox.container-indicator.style-3`
+`arcticfox.container-indicator.style-4`
 `arcticfox.extensions-menu`
 `arcticfox.extensions-badge`
 `arcticfox.extensions-icons`
